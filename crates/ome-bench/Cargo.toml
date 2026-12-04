@@ -1,0 +1,11 @@
+[package]
+name = "ome-bench"
+description = "Synthetic order-flow generator and benchmarks for ome-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ome-core = { path = "../ome-core" }
+hdrhistogram = "7.5"
